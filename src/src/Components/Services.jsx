@@ -87,7 +87,7 @@ const Services = () => {
     { 
       id: 1, 
       title: "Campaign Strategy & Planning Center", 
-      desc: "We build clear, high-impact campaign strategies that put your brand in front of the right people at the right moment. Everything — from planning to execution — is designed with intention and precision. Your campaigns don't just reach audiences; they influence them. A complete approach that delivers clarity, momentum, and measurable results.",
+      desc: "High-impact campaign strategies designed to reach the right audience at the right time. From planning to execution, every move is intentional and result-focused. Your campaigns don't just reach people — they influence them.",
       image: serviceImages.campaign,
       colorFrom: "#8666A5",
       colorTo: "#b39ddb",
@@ -96,7 +96,7 @@ const Services = () => {
     { 
       id: 2, 
       title: "Digital Performance Engine", 
-      desc: "Our data-backed digital and performance marketing strategies are built for serious growth. We optimize every stage of your funnel with insights, not assumptions. From ads to analytics, every move is crafted to drive conversions and scale efficiently. You get clarity, ROI, and momentum — all in one place.",
+      desc: "Data-driven marketing built for real, scalable growth. We optimize every stage of your funnel to drive conversions and ROI. Clear strategy. Measurable results. Sustainable momentum.",
       image: serviceImages.social,
       colorFrom: "#8666A5",
       colorTo: "#b39ddb",
@@ -105,7 +105,7 @@ const Services = () => {
     { 
       id: 3, 
       title: "Social Media PowerHub", 
-      desc: "We create engaging, relatable content that strengthens your online identity. Your brand voice becomes clearer, more consistent, and more human across platforms. We focus on real interactions, not empty numbers. The result: an online presence that people want to follow and engage with.",
+      desc: "Engaging, relatable content that builds a strong and consistent brand voice. We focus on real engagement, not vanity numbers. Your social presence becomes human, active, and trusted.",
       image: serviceImages.influencer,
       colorFrom: "#8666A5",
       colorTo: "#b39ddb",
@@ -114,7 +114,7 @@ const Services = () => {
     { 
       id: 4, 
       title: "Influence & Celebrity Connect", 
-      desc: "We merge influencer and celebrity marketing into one powerful collaboration ecosystem. From genuine creators to high-impact public figures — we match your brand with personalities who truly fit. Every partnership is chosen for authenticity, relevance, and conversion potential. This builds trust, visibility, and authority — all at once.",
+      desc: "Strategic collaborations with influencers and celebrities who truly fit your brand. Chosen for authenticity, relevance, and impact. Visibility, trust, and authority — amplified.",
       image: serviceImages.celebrity,
       colorFrom: "#8666A5",
       colorTo: "#b39ddb",
@@ -123,7 +123,7 @@ const Services = () => {
     { 
       id: 5, 
       title: "Brand Identity Lab", 
-      desc: "We craft modern, premium-brand visuals designed to make your brand unforgettable. From logos to complete identity systems, everything is built with clarity and personality. No templates, no shortcuts — only thoughtful, impactful design. Your brand becomes visually strong, distinct, and instantly recognizable.",
+      desc: "Premium brand visuals crafted to stand out and stay memorable. From logos to full identity systems, everything is built with clarity and personality. No templates — only thoughtful design.",
       image: serviceImages.website,
       colorFrom: "#8666A5",
       colorTo: "#b39ddb",
@@ -132,7 +132,7 @@ const Services = () => {
     { 
       id: 6, 
       title: "Web & App Experience Studio", 
-      desc: "We design and develop fast, clean, user-friendly websites and mobile apps. Every experience is built for smooth navigation, trust, and powerful conversion. Whether it's a website, an app, or a complete digital ecosystem — we create products that perform. Your digital presence becomes stronger, smarter, and future-ready.",
+      desc: "Fast, clean, user-friendly websites and apps built to perform. Designed for smooth experiences, trust, and conversions. Your digital presence, future-ready.",
       image: serviceImages.digital,
       colorFrom: "#8666A5",
       colorTo: "#b39ddb",
@@ -141,7 +141,7 @@ const Services = () => {
     { 
       id: 7, 
       title: "On-Ground Activation Force", 
-      desc: "We create offline events and activations that bring your brand to life in the real world. Every detail is crafted to spark engagement, build trust, and increase visibility. Perfect for community building, product launches, and brand experience. It's your brand — but more human, more memorable, more impactful.",
+      desc: "Offline events and activations that bring your brand to life. Designed to build trust, engagement, and real-world impact. Memorable experiences that connect.",
       image: serviceImages.offline,
       colorFrom: "#8666A5",
       colorTo: "#b39ddb",
@@ -150,7 +150,7 @@ const Services = () => {
     { 
       id: 8, 
       title: "AI Growth Solutions", 
-      desc: "We build smart, automated tools that save time and boost efficiency. From content to workflows, AI enhances accuracy, creativity, and speed. It's like upgrading your business with an extra brain — without extra hiring. Your operations become faster, smoother, and more scalable.",
+      desc: "Smart automation that saves time and boosts efficiency. AI-powered systems that streamline workflows and scale growth. Work smarter. Grow faster.",
       image: serviceImages.ai,
       colorFrom: "#8666A5",
       colorTo: "#b39ddb",
